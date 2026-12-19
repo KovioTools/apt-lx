@@ -1,0 +1,444 @@
+{
+ "arms": [
+  {
+   "experiment": "Exp2 cascade",
+   "arm": "Deep 1.5B alone",
+   "correct": 16,
+   "n": 30,
+   "acc": 0.5333,
+   "ci": [
+    0.3614,
+    0.6977
+   ],
+   "tokens": 6865,
+   "tokens_per_correct": 429.1,
+   "note": "30 deep calls"
+  },
+  {
+   "experiment": "Exp2 cascade",
+   "arm": "Fast 0.5B alone",
+   "correct": 8,
+   "n": 30,
+   "acc": 0.2667,
+   "ci": [
+    0.1418,
+    0.4445
+   ],
+   "tokens": 8122,
+   "tokens_per_correct": 1015.2,
+   "note": "no escalation"
+  },
+  {
+   "experiment": "Exp2 cascade",
+   "arm": "G1 mean-logprob gate",
+   "correct": 12,
+   "n": 30,
+   "acc": 0.4,
+   "ci": [
+    0.2459,
+    0.5768
+   ],
+   "tokens": 11735,
+   "tokens_per_correct": 977.9,
+   "note": "15 escalated"
+  },
+  {
+   "experiment": "Exp2 cascade",
+   "arm": "G2 logistic gate",
+   "correct": 13,
+   "n": 30,
+   "acc": 0.4333,
+   "ci": [
+    0.2738,
+    0.608
+   ],
+   "tokens": 12161,
+   "tokens_per_correct": 935.5,
+   "note": "16 escalated"
+  },
+  {
+   "experiment": "Exp2 cascade",
+   "arm": "G* length gate (final)",
+   "correct": 14,
+   "n": 30,
+   "acc": 0.4667,
+   "ci": [
+    0.3023,
+    0.6386
+   ],
+   "tokens": 12584,
+   "tokens_per_correct": 898.9,
+   "note": "18 escalated"
+  },
+  {
+   "experiment": "Exp2 cascade",
+   "arm": "G3 random 40% (mean of 200)",
+   "correct": 11.2,
+   "n": 30,
+   "acc": 0.3733,
+   "ci": [
+    0.2241,
+    0.5513
+   ],
+   "tokens": 10832,
+   "tokens_per_correct": 967.1,
+   "note": "11.9 escalated"
+  },
+  {
+   "experiment": "Exp3 prompt n=30",
+   "arm": "Standard CoT",
+   "correct": 15,
+   "n": 30,
+   "acc": 0.5,
+   "ci": [
+    0.3315,
+    0.6685
+   ],
+   "tokens": 7322,
+   "tokens_per_correct": 488.1,
+   "note": "11 cap hits"
+  },
+  {
+   "experiment": "Exp3 prompt n=30",
+   "arm": "Concise prompt",
+   "correct": 13,
+   "n": 30,
+   "acc": 0.4333,
+   "ci": [
+    0.2738,
+    0.608
+   ],
+   "tokens": 3025,
+   "tokens_per_correct": 232.7,
+   "note": "1 cap hit"
+  },
+  {
+   "experiment": "Exp4 prompt n=100",
+   "arm": "Standard CoT",
+   "correct": 76,
+   "n": 100,
+   "acc": 0.76,
+   "ci": [
+    0.6677,
+    0.8331
+   ],
+   "tokens": 21423,
+   "tokens_per_correct": 281.9,
+   "note": "0 cap hits"
+  },
+  {
+   "experiment": "Exp4 prompt n=100",
+   "arm": "Concise prompt",
+   "correct": 61,
+   "n": 100,
+   "acc": 0.61,
+   "ci": [
+    0.512,
+    0.6998
+   ],
+   "tokens": 9387,
+   "tokens_per_correct": 153.9,
+   "note": "1 cap hit"
+  },
+  {
+   "experiment": "Exp5 spec decode",
+   "arm": "Plain",
+   "correct": 11,
+   "n": 15,
+   "acc": 0.7333,
+   "ci": [
+    0.4805,
+    0.891
+   ],
+   "tokens": null,
+   "tokens_per_correct": null,
+   "note": "7.71 tok/s"
+  },
+  {
+   "experiment": "Exp5 spec decode",
+   "arm": "Prompt-lookup",
+   "correct": 11,
+   "n": 15,
+   "acc": 0.7333,
+   "ci": [
+    0.4805,
+    0.891
+   ],
+   "tokens": null,
+   "tokens_per_correct": null,
+   "note": "3.12 tok/s"
+  },
+  {
+   "experiment": "Exp5 spec decode",
+   "arm": "0.5B draft model",
+   "correct": 11,
+   "n": 15,
+   "acc": 0.7333,
+   "ci": [
+    0.4805,
+    0.891
+   ],
+   "tokens": null,
+   "tokens_per_correct": null,
+   "note": "3.59 tok/s"
+  },
+  {
+   "experiment": "Exp6 voting",
+   "arm": "0.5B greedy",
+   "correct": 21,
+   "n": 50,
+   "acc": 0.42,
+   "ci": [
+    0.2937,
+    0.5577
+   ],
+   "tokens": null,
+   "tokens_per_correct": null,
+   "note": "baseline"
+  },
+  {
+   "experiment": "Exp6 voting",
+   "arm": "0.5B majority of 3",
+   "correct": 20,
+   "n": 50,
+   "acc": 0.4,
+   "ci": [
+    0.2761,
+    0.5382
+   ],
+   "tokens": null,
+   "tokens_per_correct": null,
+   "note": "1990 s"
+  },
+  {
+   "experiment": "Exp6 voting",
+   "arm": "1.5B greedy",
+   "correct": 31,
+   "n": 50,
+   "acc": 0.62,
+   "ci": [
+    0.4815,
+    0.7414
+   ],
+   "tokens": null,
+   "tokens_per_correct": null,
+   "note": "1307 s"
+  },
+  {
+   "experiment": "Exp7 PAL",
+   "arm": "PAL run 1",
+   "correct": 67,
+   "n": 100,
+   "acc": 0.67,
+   "ci": [
+    0.5731,
+    0.7544
+   ],
+   "tokens": 5312,
+   "tokens_per_correct": 79.3,
+   "note": "1 code failure"
+  },
+  {
+   "experiment": "Exp8 PAL+agreement",
+   "arm": "PAL run 2",
+   "correct": 68,
+   "n": 100,
+   "acc": 0.68,
+   "ci": [
+    0.5834,
+    0.7633
+   ],
+   "tokens": 5541,
+   "tokens_per_correct": 81.5,
+   "note": "1 code failure"
+  },
+  {
+   "experiment": "Exp8 PAL+agreement",
+   "arm": "PAL1+PAL2+CoT fallback",
+   "correct": 77,
+   "n": 100,
+   "acc": 0.77,
+   "ci": [
+    0.6785,
+    0.8416
+   ],
+   "tokens": 19513,
+   "tokens_per_correct": 253.4,
+   "note": "34 disagreements to CoT"
+  },
+  {
+   "experiment": "Exp9 router n=100",
+   "arm": "Free 550B model alone",
+   "correct": 91,
+   "n": 100,
+   "acc": 0.91,
+   "ci": [
+    0.8377,
+    0.9519
+   ],
+   "tokens": 46917,
+   "tokens_per_correct": 515.6,
+   "note": "100 big calls"
+  },
+  {
+   "experiment": "Exp9 router n=100",
+   "arm": "1.5B CoT alone",
+   "correct": 76,
+   "n": 100,
+   "acc": 0.76,
+   "ci": [
+    0.6677,
+    0.8331
+   ],
+   "tokens": 21423,
+   "tokens_per_correct": 281.9,
+   "note": "local"
+  },
+  {
+   "experiment": "Exp9 router n=100",
+   "arm": "Agreement router",
+   "correct": 88,
+   "n": 100,
+   "acc": 0.88,
+   "ci": [
+    0.8019,
+    0.93
+   ],
+   "tokens": 29707,
+   "tokens_per_correct": 337.6,
+   "note": "34 big calls"
+  },
+  {
+   "experiment": "Exp10 replication n=99",
+   "arm": "Free 550B model alone",
+   "correct": 84,
+   "n": 99,
+   "acc": 0.8485,
+   "ci": [
+    0.765,
+    0.906
+   ],
+   "tokens": 50404,
+   "tokens_per_correct": 600.0,
+   "note": "99 big calls"
+  },
+  {
+   "experiment": "Exp10 replication n=99",
+   "arm": "1.5B CoT alone",
+   "correct": 70,
+   "n": 99,
+   "acc": 0.7071,
+   "ci": [
+    0.611,
+    0.7876
+   ],
+   "tokens": 23503,
+   "tokens_per_correct": 335.8,
+   "note": "local"
+  },
+  {
+   "experiment": "Exp10 replication n=99",
+   "arm": "PAL run 1",
+   "correct": 54,
+   "n": 99,
+   "acc": 0.5455,
+   "ci": [
+    0.4475,
+    0.64
+   ],
+   "tokens": null,
+   "tokens_per_correct": null,
+   "note": ""
+  },
+  {
+   "experiment": "Exp10 replication n=99",
+   "arm": "PAL run 2",
+   "correct": 54,
+   "n": 99,
+   "acc": 0.5455,
+   "ci": [
+    0.4475,
+    0.64
+   ],
+   "tokens": null,
+   "tokens_per_correct": null,
+   "note": ""
+  },
+  {
+   "experiment": "Exp10 replication n=99",
+   "arm": "Agreement router",
+   "correct": 75,
+   "n": 99,
+   "acc": 0.7576,
+   "ci": [
+    0.6646,
+    0.8313
+   ],
+   "tokens": 30230,
+   "tokens_per_correct": 403.1,
+   "note": "36 big calls"
+  }
+ ],
+ "pairs": [
+  {
+   "name": "Exp2 G* vs deep",
+   "better": 1,
+   "worse": 3,
+   "p": 0.625
+  },
+  {
+   "name": "Exp3 concise vs standard",
+   "better": 0,
+   "worse": 2,
+   "p": 0.5
+  },
+  {
+   "name": "Exp4 concise vs standard",
+   "better": 3,
+   "worse": 18,
+   "p": 0.0014896392822265625
+  },
+  {
+   "name": "Exp6 vote vs 1.5B",
+   "better": 3,
+   "worse": 14,
+   "p": 0.012725830078125
+  },
+  {
+   "name": "Exp7 PAL vs CoT",
+   "better": 7,
+   "worse": 16,
+   "p": 0.0931396484375
+  },
+  {
+   "name": "Exp8 hybrid vs CoT",
+   "better": 6,
+   "worse": 5,
+   "p": 1.0
+  },
+  {
+   "name": "Exp9 router vs CoT",
+   "better": 18,
+   "worse": 6,
+   "p": 0.022655844688415527
+  },
+  {
+   "name": "Exp9 router vs 550B",
+   "better": 3,
+   "worse": 6,
+   "p": 0.5078125
+  },
+  {
+   "name": "Exp10 router vs 550B",
+   "better": 2,
+   "worse": 11,
+   "p": 0.0224609375
+  },
+  {
+   "name": "Exp10 router vs CoT",
+   "better": 19,
+   "worse": 14,
+   "p": 0.48685024166479707
+  }
+ ]
+}

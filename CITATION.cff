@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this paper or bundle, cite it as below."
+type: software
+title: "Agreement Is Not Confidence: Nine Preregistered Experiments on Cheap Inference for Small Open Models"
+authors:
+  - family-names: "Singh"
+    given-names: "Nishant"
+    affiliation: "Audora Tech"
+date-released: "2026-12-12"
+license: "MIT"
+abstract: >-
+  Nine preregistered experiments on GSM8K testing whether a small open model on
+  one CPU core can match a much larger model by spending its compute more
+  cleverly. For the strategies tested the answer is no, and the paper's central
+  finding is that agreement between cheap runs is not confidence.
